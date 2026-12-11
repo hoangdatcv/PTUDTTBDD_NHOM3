@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/health_navigation"
+    app:startDestination="@id/home">
+
+    <fragment
+        android:id="@+id/home"
+        android:name="com.example.btl_android.home.HomeFragment"
+        android:label="@string/title_home" />
+
+    <fragment
+        android:id="@+id/medication_schedule"
+        android:name="com.example.btl_android.medication.MedicationScheduleFragment"
+        android:label="@string/title_medication_schedule" />
+
+    <fragment
+        android:id="@+id/appointment_calendar"
+        android:name="com.example.btl_android.appointment.AppointmentCalendarFragment"
+        android:label="@string/title_appointment_calendar" />
+
+    <fragment
+        android:id="@+id/medical_history"
+        android:name="com.example.btl_android.history.MedicalHistoryFragment"
+        android:label="@string/title_medical_history" />
+
+    <fragment
+        android:id="@+id/medical_history_detail"
+        android:name="com.example.btl_android.history.MedicalHistoryDetailFragment"
+        android:label="@string/title_medical_history_detail">
+        <argument
+            android:name="visitId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profile"
+        android:name="com.example.btl_android.profile.ProfileFragment"
+        android:label="@string/title_profile" />
+
+    <fragment
+        android:id="@+id/update_metrics"
+        android:name="com.example.btl_android.metrics.UpdateMetricsFragment"
+        android:label="@string/title_update_metrics" />
+
+    <fragment
+        android:id="@+id/health_metrics_chart"
+        android:name="com.example.btl_android.metrics.HealthMetricsChartFragment"
+        android:label="@string/title_health_metrics_chart" />
+
+    <fragment
+        android:id="@+id/add_medication"
+        android:name="com.example.btl_android.medication.AddMedicationFragment"
+        android:label="@string/title_add_medication" />
+
+    <fragment
+        android:id="@+id/medication_reminder"
+        android:name="com.example.btl_android.medication.MedicationReminderFragment"
+        android:label="@string/title_medication_reminder" />
+
+    <fragment
+        android:id="@+id/new_appointment"
+        android:name="com.example.btl_android.appointment.NewAppointmentFragment"
+        android:label="@string/title_new_appointment" />
+
+    <fragment
+        android:id="@+id/health_chat"
+        android:name="com.example.btl_android.chat.HealthChatFragment"
+        android:label="@string/title_health_chat" />
+</navigation>

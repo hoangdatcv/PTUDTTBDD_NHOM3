@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/home" android:icon="@drawable/ic_health_home" android:title="@string/tab_home" />
+    <item android:id="@id/medication_schedule" android:icon="@drawable/ic_health_pill" android:title="@string/tab_medication_schedule" />
+    <item android:id="@id/appointment_calendar" android:icon="@drawable/ic_health_calendar" android:title="@string/tab_appointment_calendar" />
+    <item android:id="@id/medical_history" android:icon="@drawable/ic_health_history" android:title="@string/tab_medical_history" />
+    <item android:id="@id/profile" android:icon="@drawable/ic_health_user" android:title="@string/tab_profile" />
+</menu>

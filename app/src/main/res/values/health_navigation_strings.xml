@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_home">Trang chủ</string>
+    <string name="title_medication_schedule">Lịch uống thuốc</string>
+    <string name="title_appointment_calendar">Lịch khám</string>
+    <string name="title_medical_history">Lịch sử khám bệnh</string>
+    <string name="title_medical_history_detail">Chi tiết lần khám</string>
+    <string name="title_health_metrics_chart">Biểu đồ sức khỏe</string>
+    <string name="title_profile">Hồ sơ cá nhân</string>
+    <string name="title_update_metrics">Cập nhật chỉ số</string>
+    <string name="title_add_medication">Thêm thuốc</string>
+    <string name="title_medication_reminder">Nhắc trước giờ uống thuốc</string>
+    <string name="title_new_appointment">Đặt lịch khám mới</string>
+    <string name="title_health_chat">AI tư vấn sức khỏe</string>
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_medication_schedule">Thuốc</string>
+    <string name="tab_appointment_calendar">Khám</string>
+    <string name="tab_medical_history">Lịch sử</string>
+    <string name="tab_profile">Cá nhân</string>
+    <string name="health_back">Quay lại</string>
+</resources>

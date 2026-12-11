@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingStart="16dp"
+    android:paddingTop="10dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_pill"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@id/medication_name"
+                android:text="Tên thuốc"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/medication_name"
+                style="@style/HealthField"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:hint="Nhập tên thuốc"
+                android:inputType="textCapSentences"
+                android:imeOptions="actionNext"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_flask"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@id/medication_dosage"
+                android:text="Liều lượng"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/medication_dosage"
+                style="@style/HealthField"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:hint="Ví dụ: 500 mg"
+                android:inputType="text"
+                android:imeOptions="actionNext"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_pill"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@id/medication_pills"
+                android:text="Số viên mỗi lần"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/medication_pills"
+                style="@style/HealthField"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:hint="Ví dụ: 1"
+                android:inputType="numberDecimal"
+                android:imeOptions="actionDone"
+                android:singleLine="true" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_calendar"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@id/medication_count"
+                android:text="Số lần/ngày"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <Spinner
+                android:id="@+id/medication_count"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="0.57"
+                android:paddingStart="8dp"
+                android:spinnerMode="dropdown" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/medication_time_fields"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_calendar"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:text="Ngày bắt đầu"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/medication_start"
+                style="@style/HealthSecondaryButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:text="Chọn ngày"
+                app:icon="@drawable/ic_health_calendar"
+                app:iconGravity="textEnd"
+                app:iconSize="18dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_calendar"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@+id/medication_end"
+                android:text="@string/medication_end_date"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@id/medication_end"
+                style="@style/HealthSecondaryButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:text="@string/medication_no_end_date"
+                app:icon="@drawable/ic_health_calendar"
+                app:iconGravity="textEnd"
+                app:iconSize="18dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.43"
+                android:paddingEnd="8dp"
+                android:drawableStart="@drawable/ic_health_note"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/health_blue"
+                android:labelFor="@id/medication_note"
+                android:text="Ghi chú"
+                android:textColor="@color/health_ink"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/medication_note"
+                style="@style/HealthField"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="0.57"
+                android:hint="Ví dụ: Uống sau ăn…"
+                android:inputType="textCapSentences|textMultiLine"
+                android:gravity="top|start"
+                android:minLines="3" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/medication_form_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="?attr/colorError"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/save_medication"
+            style="@style/HealthPrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lưu thuốc" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cancel_medication"
+            style="@style/HealthSecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hủy" />
+    </LinearLayout>
+</ScrollView>

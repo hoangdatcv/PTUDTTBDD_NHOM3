@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Health.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/health_blue</item>
+        <item name="colorOnPrimary">@color/health_white</item>
+        <item name="colorPrimaryContainer">@color/health_blue_tint</item>
+        <item name="colorOnPrimaryContainer">@color/health_blue_dark</item>
+        <item name="colorSurface">@color/health_white</item>
+        <item name="colorOnSurface">@color/health_ink</item>
+        <item name="colorOnSurfaceVariant">@color/health_muted</item>
+        <item name="colorOutline">@color/health_border</item>
+        <item name="android:windowBackground">@color/health_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Base.Theme.BTL_ANDROID" parent="Theme.Health.Light" />
+
+    <style name="Theme.BTL_ANDROID" parent="Base.Theme.BTL_ANDROID" />
+</resources>

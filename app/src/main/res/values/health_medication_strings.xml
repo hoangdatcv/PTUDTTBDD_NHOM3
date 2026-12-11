@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="medication_end_date">Ngày kết thúc</string>
+    <string name="medication_no_end_date">Không giới hạn</string>
+    <string name="medication_end_label">Kết thúc %1$s</string>
+    <string name="medication_saved">Đã lưu lịch uống thuốc</string>
+    <string name="reminder_alarm_description">Dùng chuông báo thức. Bạn có thể tắt chuông từ thông báo.</string>
+    <string name="reminder_dismiss">Tắt chuông</string>
+</resources>

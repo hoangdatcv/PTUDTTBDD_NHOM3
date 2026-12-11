@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/HealthCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:id="@+id/history_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="top"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/history_date"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="8dp"
+                    android:textColor="@color/health_ink"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:drawableStartCompat="@drawable/ic_health_calendar"
+                    app:drawableTint="@color/health_blue" />
+
+                <TextView
+                    android:id="@+id/history_clinic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:drawablePadding="8dp"
+                    android:textColor="@color/health_ink"
+                    app:drawableStartCompat="@drawable/ic_health_location"
+                    app:drawableTint="@color/health_blue" />
+
+                <TextView
+                    android:id="@+id/history_diagnosis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:drawablePadding="8dp"
+                    android:textColor="@color/health_ink"
+                    app:drawableStartCompat="@drawable/ic_health_note"
+                    app:drawableTint="@color/health_blue" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="6dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_health_chevron_right"
+                app:tint="@color/health_muted" />
+        </LinearLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            app:chipSpacingHorizontal="6dp">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/history_prescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="false"
+                android:text="@string/history_prescription"
+                android:textColor="@color/health_blue_dark"
+                android:textSize="12sp"
+                app:chipBackgroundColor="@color/health_blue_tint"
+                app:chipEndPadding="7dp"
+                app:chipIcon="@drawable/ic_health_pill"
+                app:chipIconSize="16dp"
+                app:chipIconTint="@color/health_blue"
+                app:chipStartPadding="7dp"
+                app:chipStrokeColor="@color/health_border"
+                app:chipStrokeWidth="1dp"
+                app:ensureMinTouchTargetSize="true"
+                app:textEndPadding="0dp"
+                app:textStartPadding="4dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/history_tests"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="false"
+                android:text="@string/history_tests"
+                android:textColor="@color/health_blue_dark"
+                android:textSize="12sp"
+                app:chipBackgroundColor="@color/health_blue_tint"
+                app:chipEndPadding="7dp"
+                app:chipIcon="@drawable/ic_health_flask"
+                app:chipIconSize="16dp"
+                app:chipIconTint="@color/health_blue"
+                app:chipStartPadding="7dp"
+                app:chipStrokeColor="@color/health_border"
+                app:chipStrokeWidth="1dp"
+                app:ensureMinTouchTargetSize="true"
+                app:textEndPadding="0dp"
+                app:textStartPadding="4dp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/history_follow_up"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checkable="false"
+                android:text="@string/history_follow_up"
+                android:textColor="@color/health_blue_dark"
+                android:textSize="12sp"
+                app:chipBackgroundColor="@color/health_blue_tint"
+                app:chipEndPadding="7dp"
+                app:chipIcon="@drawable/ic_health_calendar"
+                app:chipIconSize="16dp"
+                app:chipIconTint="@color/health_blue"
+                app:chipStartPadding="7dp"
+                app:chipStrokeColor="@color/health_border"
+                app:chipStrokeWidth="1dp"
+                app:ensureMinTouchTargetSize="true"
+                app:textEndPadding="0dp"
+                app:textStartPadding="4dp" />
+        </com.google.android.material.chip.ChipGroup>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

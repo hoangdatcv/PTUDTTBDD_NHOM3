@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingStart="16dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioGroup
+            android:id="@+id/medication_reminder_offset"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/reminder_offset_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="5 phút" />
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/reminder_offset_10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="10 phút" />
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/reminder_offset_15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="15 phút" />
+
+            <com.google.android.material.radiobutton.MaterialRadioButton
+                android:id="@+id/reminder_offset_30"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="30 phút" />
+        </RadioGroup>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp"
+            android:background="@color/health_border"
+            android:importantForAccessibility="no" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/medication_reminder_vibration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
+            android:text="Rung"
+            android:textColor="@color/health_ink"
+            android:textSize="15sp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/medication_reminder_sound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
+            android:text="Âm thanh"
+            android:textColor="@color/health_ink"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/reminder_alarm_description"
+            android:textColor="@color/health_muted"
+            android:textSize="13sp" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/medication_reminder_repeat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="48dp"
+            android:text="Nhắc lại"
+            android:textColor="@color/health_ink"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Nhắc lại vào giờ uống nếu lần uống vẫn chưa được đánh dấu."
+            android:textColor="@color/health_muted"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/medication_exact_explanation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Android có thể gửi nhắc trễ nếu chưa cấp quyền báo thức chính xác."
+            android:textColor="@color/health_muted"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/medication_exact_access"
+            style="@style/HealthSecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cho phép nhắc đúng giờ"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/medication_reminder_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="?attr/colorError"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/medication_reminder_save"
+            style="@style/HealthPrimaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lưu cài đặt"
+            android:layout_marginTop="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/medication_reminder_cancel"
+            style="@style/HealthSecondaryButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hủy" />
+    </LinearLayout>
+</ScrollView>

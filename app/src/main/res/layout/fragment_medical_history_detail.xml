@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusableInTouchMode="true"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/history_detail_unavailable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/history_unavailable"
+            android:textColor="@color/health_muted"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/history_detail_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/HealthCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:id="@+id/history_detail_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/HealthSectionTitle"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_calendar"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_clinic"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_location"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_specialty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_medical"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_doctor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_user"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_reason"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_note"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_notes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_history"
+                        app:drawableTint="@color/health_blue" />
+
+                    <TextView
+                        android:id="@+id/history_detail_reminder"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:drawablePadding="8dp"
+                        android:textColor="@color/health_ink"
+                        app:drawableStartCompat="@drawable/ic_health_bell"
+                        app:drawableTint="@color/health_blue" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/history_diagnosis_hint">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/history_detail_diagnosis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top|start"
+                    android:inputType="textCapSentences|textMultiLine"
+                    android:maxLength="1000"
+                    android:minLines="2" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/history_save_diagnosis"
+                style="@style/HealthPrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/history_save_diagnosis" />
+
+            <TextView
+                android:id="@+id/history_detail_medications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/health_ink" />
+
+            <TextView
+                android:id="@+id/history_detail_follow_ups"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="@color/health_ink" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/history_add_medication"
+                style="@style/HealthSecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/history_schedule_medication"
+                app:icon="@drawable/ic_health_pill"
+                app:iconGravity="textStart" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/history_add_follow_up"
+                style="@style/HealthSecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/history_schedule_follow_up"
+                app:icon="@drawable/ic_health_calendar"
+                app:iconGravity="textStart" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_chat_label">Chat</string>
+    <string name="home_metrics_title">Chỉ số sức khỏe</string>
+    <string name="home_no_measurements">Chưa có chỉ số sức khỏe</string>
+    <string name="home_last_measurement">Ghi lần gần nhất %1$s</string>
+    <string name="home_metric_placeholder">—</string>
+    <string name="metric_heart">Nhịp tim</string>
+    <string name="metric_pressure">Huyết áp</string>
+    <string name="metric_weight">Cân nặng</string>
+    <string name="metric_bpm">bpm</string>
+    <string name="metric_mmhg">mmHg</string>
+    <string name="metric_kg">kg</string>
+    <string name="metric_heart_with_unit">Nhịp tim (bpm)</string>
+    <string name="metric_pressure_with_unit">Huyết áp (mmHg)</string>
+    <string name="metric_glucose_with_unit">Đường huyết (mg/dL)</string>
+    <string name="metric_weight_with_unit">Cân nặng (kg)</string>
+    <string name="metric_sleep_with_unit">Giấc ngủ (giờ)</string>
+    <string name="metric_heart_hint">Ví dụ 72</string>
+    <string name="metric_pressure_hint">Ví dụ 120/80</string>
+    <string name="metric_glucose_hint">Ví dụ 100</string>
+    <string name="metric_weight_hint">Ví dụ 63,0</string>
+    <string name="metric_sleep_hint">Ví dụ 7,5</string>
+    <string name="metric_notes">Ghi chú</string>
+    <string name="metric_notes_hint">Ví dụ Cảm thấy khỏe, ngủ tốt…</string>
+    <string name="metric_save">Lưu chỉ số</string>
+    <string name="metric_cancel">Hủy</string>
+    <color name="metric_secondary_color">#137C69</color>
+    <string name="metric_glucose">Đường huyết</string>
+    <string name="metric_sleep">Giấc ngủ</string>
+    <string name="metric_mgdl">mg/dL</string>
+    <string name="metric_hours">giờ</string>
+    <string name="chart_open">Xem biểu đồ</string>
+    <string name="chart_empty">Chưa có lần đo cho chỉ số này.</string>
+    <string name="chart_previous">Lần đo trước</string>
+    <string name="chart_next">Lần đo sau</string>
+    <string name="chart_systolic">● Tâm thu</string>
+    <string name="chart_diastolic">● Tâm trương</string>
+    <string name="chart_value">%1$s %2$s</string>
+</resources>

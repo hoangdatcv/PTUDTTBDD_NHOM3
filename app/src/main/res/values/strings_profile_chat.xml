@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_loading">Đang tải hồ sơ</string>
+    <string name="profile_load_retry">Không thể đọc hồ sơ. Thử lại</string>
+    <string name="profile_empty">Chưa có thông tin hồ sơ</string>
+    <string name="profile_personal_heading">Thông tin cá nhân</string>
+    <string name="profile_name_label">Họ và tên</string>
+    <string name="profile_name_hint">Họ và tên</string>
+    <string name="profile_birth_date_label">Ngày sinh</string>
+    <string name="profile_birth_date_hint">dd/MM/yyyy</string>
+    <string name="profile_gender_label">Giới tính</string>
+    <string name="profile_gender_hint">Giới tính</string>
+    <string name="profile_phone_label">Số điện thoại</string>
+    <string name="profile_phone_hint">Số điện thoại</string>
+    <string name="profile_email_label">Email</string>
+    <string name="profile_email_hint">Email</string>
+    <string name="profile_emergency_heading">Liên hệ khẩn cấp</string>
+    <string name="profile_emergency_name_label">Người liên hệ</string>
+    <string name="profile_emergency_name_hint">Tên người liên hệ</string>
+    <string name="profile_emergency_phone_label">Số điện thoại</string>
+    <string name="profile_emergency_phone_hint">Số điện thoại khẩn cấp</string>
+    <string name="profile_insurance_heading">Thông tin bảo hiểm</string>
+    <string name="profile_insurance_number_label">Số thẻ BHYT</string>
+    <string name="profile_insurance_number_hint">Số thẻ bảo hiểm</string>
+    <string name="profile_insurance_validity_label">Thời hạn</string>
+    <string name="profile_insurance_validity_hint">Từ ngày – đến ngày</string>
+    <string name="profile_notification_heading">Cài đặt thông báo</string>
+    <string name="profile_notifications">Thông báo nhắc lịch</string>
+    <string name="profile_save">Lưu hồ sơ</string>
+    <string name="chat_input_hint">Nhập câu hỏi…</string>
+    <string name="chat_send">Gửi tin nhắn</string>
+    <string name="chat_disconnected">Chatbot chưa được kết nối</string>
+</resources>

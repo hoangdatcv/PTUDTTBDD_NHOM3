@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_search">Tìm theo chẩn đoán, cơ sở khám…</string>
+    <string name="history_empty">Chưa có dữ liệu lịch sử khám bệnh.</string>
+    <string name="history_no_match">Không tìm thấy bản ghi phù hợp.</string>
+    <string name="history_clinic_missing">Chưa có thông tin cơ sở khám.</string>
+    <string name="history_diagnosis_label">Chẩn đoán: %1$s</string>
+    <string name="history_diagnosis_missing">Chẩn đoán: Chưa cập nhật</string>
+    <string name="history_open_detail">Xem chi tiết lần khám ngày %1$s</string>
+    <string name="history_unavailable">Không tải được thông tin lần khám.</string>
+    <string name="history_prescription">Đơn thuốc</string>
+    <string name="history_tests">Xét nghiệm</string>
+    <string name="history_no_tests">Chưa có kết quả xét nghiệm.</string>
+    <string name="history_follow_up">Tái khám</string>
+    <string name="history_specialty">Chuyên khoa: %1$s</string>
+    <string name="history_doctor">Bác sĩ: %1$s</string>
+    <string name="history_reason">Lý do khám: %1$s</string>
+    <string name="history_notes">Ghi chú lịch khám: %1$s</string>
+    <string name="history_notes_empty">Chưa có ghi chú</string>
+    <string name="history_reminder_on">Nhắc lịch: Trước 30 phút</string>
+    <string name="history_reminder_off">Nhắc lịch: Tắt</string>
+    <string name="history_diagnosis_hint">Chẩn đoán sau khám</string>
+    <string name="history_save_diagnosis">Lưu chẩn đoán</string>
+    <string name="history_saved_diagnosis">Đã lưu chẩn đoán</string>
+    <string name="history_cannot_save">Chưa thể lưu chẩn đoán. Vui lòng thử lại.</string>
+    <string name="history_schedule_medication">Đặt lịch uống thuốc</string>
+    <string name="history_schedule_follow_up">Đặt lịch tái khám</string>
+    <string name="history_medication_list">Đơn thuốc\n%1$s</string>
+    <string name="history_follow_up_list">Tái khám\n%1$s</string>
+</resources>
